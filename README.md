@@ -2,7 +2,7 @@
 
 **Network & Infrastructure Engineer** in Kansas City. I keep networks fast, servers boring, and outages short.
 
-By day I work on infrastructure at a software company, after years as a network engineer there. After hours I run a homelab
+By day I work on infrastructure at a financial technology company, after years as a network engineer there. After hours I run a homelab
 the same way I'd run production: monitored, redundant, and managed as code. The best place to break something is at
 home.
 
