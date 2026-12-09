@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/zianet-banner-dark.png">
+    <img src="assets/zianet-banner-light.png" alt="ZiaNET" width="640">
+  </picture>
+</p>
+
 ## Hi, I'm Chris 👋
 
 **Network & Infrastructure Engineer** in Kansas City. I keep networks fast, servers boring, and outages short.
